@@ -1,16 +1,19 @@
 // script.js
 
-document.addEventListener("DOMContentLoaded", function() {
-    const button = document.getElementById("reverseButton");
-    const input = document.getElementById("inputString");
-    const result = document.getElementById("result");
+const input = document.getElementById("inputString");
+const result = document.getElementById("result");
+const button = document.getElementById("reverseButton");
 
-    button.addEventListener("click", function() {
-        const reversed = reverseString(input.value);
-        result.textContent = reversed;
-    });
-
-    function reverseString(str) {
-        return str.split("").reverse().join("");
-    }
+// Update reversed string in real time
+input.addEventListener("input", () => {
+    result.textContent = reverseString(input.value);
 });
+
+// Optional: still support button click
+button.addEventListener("click", () => {
+    result.textContent = reverseString(input.value);
+});
+
+function reverseString(str) {
+    return str.split("").reverse().join("");
+}

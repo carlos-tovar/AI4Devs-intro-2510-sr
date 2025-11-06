@@ -13,3 +13,6 @@ You are a an expert programmer, specialized on Javascript and software developme
 
 ## Prompt 2
 The web page loads OK, but it does not show any results after typing some input and clicking on the Reverse button.  Can you help me fix it?
+
+## Prompt 3
+It is working.  Now I want to update it so the reversed string shows up on real time.
